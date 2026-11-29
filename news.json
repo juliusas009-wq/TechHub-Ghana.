@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-29T07:49:53.052382+00:00",
+  "updated": "2026-11-29T16:43:57.116898+00:00",
   "articles": [
+    {
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "link": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "date": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "link": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "date": "Sun, 29 Nov 2026 15:04:15 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "Iran reportedly used Starlink in military operations against U.S.",
       "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
@@ -142,22 +158,6 @@
       "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to inappropriate content and risks to emotional development.",
       "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
       "date": "Wed, 25 Nov 2026 18:11:46 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "DOJ accuses former cyber executive of defrauding ransomware victims by secretly paying hackers",
-      "summary": "U.S. prosecutors accused the former executive of defrauding victims of ransomware by paying the hackers, charging victims more, and pocketing the difference.",
-      "link": "https://techcrunch.com/2026/11/25/doj-accuses-former-cyber-executive-of-defrauding-ransomware-victims-by-secretly-paying-hackers/",
-      "date": "Wed, 25 Nov 2026 17:36:51 +0000",
-      "source": "TechCrunch",
-      "category": "Cybersecurity"
-    },
-    {
-      "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-      "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
-      "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "date": "Wed, 25 Nov 2026 17:35:58 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
