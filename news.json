@@ -1,6 +1,22 @@
 {
-  "updated": "2026-11-28T18:40:57.597654+00:00",
+  "updated": "2026-11-29T00:13:19.734501+00:00",
   "articles": [
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "date": "Sat, 28 Nov 2026 22:28:01 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "date": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
       "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
@@ -142,22 +158,6 @@
       "summary": "The proposed Character.ai bankruptcy sale includes sensitive personal data from more than 21 million U.S. accounts, including 2.1 million registered to minors, the state AGs said.",
       "link": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
       "date": "Wed, 25 Nov 2026 17:35:58 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "X’s latest update for creators focuses on vertical video",
-      "summary": "As short-form video ramps up in popularity, X's new creation tools are part of its effort to compete with YouTube and Instagram.",
-      "link": "https://techcrunch.com/2026/11/25/xs-latest-update-for-creators-focuses-on-vertical-video/",
-      "date": "Wed, 25 Nov 2026 17:28:29 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "WhatsApp now lets you schedule messages in group and individual chats",
-      "summary": "Users can schedule messages from 10 minutes later to after 14 days.",
-      "link": "https://techcrunch.com/2026/11/25/whatsapp-now-lets-you-schedule-messages-in-group-and-individual-chats/",
-      "date": "Wed, 25 Nov 2026 16:57:51 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
