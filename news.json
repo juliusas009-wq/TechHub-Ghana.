@@ -1,164 +1,188 @@
 {
-  "updated": "2026-12-03T03:36:58.822298+00:00",
+  "updated": "2026-12-04T04:58:15.305151+00:00",
   "articles": [
     {
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "date": "Thu, 03 Dec 2026 02:10:36 +0000",
-      "source": "TechCrunch",
-      "category": "Artificial Intelligence"
-    },
-    {
-      "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-      "summary": "AI has swooped into the legal industry in a major way. And now AI law firm Manifest, which raised a Series A in April, has bought a 14-year-old, established New York law firm.",
-      "link": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
-      "date": "Thu, 03 Dec 2026 01:44:59 +0000",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "date": "Fri, 04 Dec 2026 00:38:56 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "summary": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to gain traction in the foldables market.",
-      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "date": "Wed, 02 Dec 2026 22:44:41 +0000",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "date": "Fri, 04 Dec 2026 00:35:52 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-      "summary": "The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.",
-      "link": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-      "date": "Wed, 02 Dec 2026 21:42:03 +0000",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "date": "Fri, 04 Dec 2026 00:14:12 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
-      "summary": "Teens can now hail Waymo robotaxis in eight cities total.",
-      "link": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
-      "date": "Wed, 02 Dec 2026 21:41:32 +0000",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+      "date": "Thu, 03 Dec 2026 23:49:46 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
-      "summary": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
-      "link": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
-      "date": "Wed, 02 Dec 2026 20:53:33 +0000",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "date": "Thu, 03 Dec 2026 22:46:02 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
-      "date": "Wed, 02 Dec 2026 20:46:53 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Flock to lay off 28% of its staff",
-      "summary": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
-      "link": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
-      "date": "Wed, 02 Dec 2026 19:39:10 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-      "date": "Wed, 02 Dec 2026 19:29:16 +0000",
-      "source": "TechCrunch",
-      "category": "Cybersecurity"
-    },
-    {
-      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
-      "summary": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their social media experience.",
-      "link": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
-      "date": "Wed, 02 Dec 2026 19:10:51 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
-      "summary": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
-      "link": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
-      "date": "Wed, 02 Dec 2026 19:08:06 +0000",
-      "source": "TechCrunch",
-      "category": "Cybersecurity"
-    },
-    {
-      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
-      "summary": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
-      "link": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
-      "date": "Wed, 02 Dec 2026 18:35:45 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\"",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
-      "date": "Wed, 02 Dec 2026 17:02:00 +0000",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "date": "Thu, 03 Dec 2026 22:22:38 +0000",
       "source": "TechCrunch",
       "category": "Programming"
     },
     {
-      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
-      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more.",
-      "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
-      "date": "Wed, 02 Dec 2026 17:00:02 +0000",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+      "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+      "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+      "date": "Thu, 03 Dec 2026 22:10:01 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
-      "summary": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him.",
-      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "date": "Wed, 02 Dec 2026 16:55:23 +0000",
+      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+      "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "date": "Thu, 03 Dec 2026 21:58:21 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
-      "date": "Wed, 02 Dec 2026 16:00:00 +0000",
+      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+      "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+      "date": "Thu, 03 Dec 2026 21:43:28 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
-      "summary": "Bolt, the Estonian transportation company,  is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
-      "link": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
-      "date": "Wed, 02 Dec 2026 14:50:26 +0000",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "date": "Thu, 03 Dec 2026 19:59:55 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
-      "date": "Wed, 02 Dec 2026 14:35:00 +0000",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "date": "Thu, 03 Dec 2026 19:52:11 +0000",
       "source": "TechCrunch",
-      "category": "Artificial Intelligence"
+      "category": "Technology"
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first time.",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-      "date": "Wed, 02 Dec 2026 14:00:00 +0000",
+      "title": "YouTube TV’s base plan price is increasing by $7",
+      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+      "date": "Thu, 03 Dec 2026 19:10:41 +0000",
       "source": "TechCrunch",
-      "category": "Cloud Computing"
+      "category": "Technology"
     },
     {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-      "date": "Wed, 02 Dec 2026 13:01:50 +0000",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "date": "Thu, 03 Dec 2026 19:02:41 +0000",
       "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+      "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+      "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+      "date": "Thu, 03 Dec 2026 17:40:44 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "date": "Thu, 03 Dec 2026 17:36:34 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
+      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
+      "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
+      "date": "Thu, 03 Dec 2026 17:25:40 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "date": "Thu, 03 Dec 2026 16:40:08 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "date": "Thu, 03 Dec 2026 16:27:49 +0000",
+      "source": "TechCrunch",
+      "category": "Cybersecurity"
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "link": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "date": "Thu, 03 Dec 2026 15:48:02 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to find them. That kind of frictionless experience starts at the blueprint&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "Technology"
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance and AI autonomy. Consider,&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "date": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "Technology"
+    },
+    {
+      "title": "The Download: A renewables power couple and encryption alarm bells",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How renewables can work together for cheaper power —Casey Crownhart A partnership can be a beautiful thing, especially when each member’s strengths complement the other’s. I’m thinking peanut butter and jelly,&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "date": "Thu, 03 Dec 2026 13:10:00 +0000",
+      "source": "MIT Technology Review",
       "category": "Technology"
     },
     {
@@ -216,30 +240,6 @@
       "date": "Tue, 01 Dec 2026 12:00:00 +0000",
       "source": "MIT Technology Review",
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthrough in encryption, will come as something of a relief to those who&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "date": "Tue, 01 Dec 2026 10:25:16 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
-    },
-    {
-      "title": "AI has helped crack the No. 1 problem in math. What now?",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first,&#160;sign up here. At a conference in the UK’s Houses of Parliament last week, Timothy Gowers, a mathematician at the University of Cambridge who won the Fields Medal (the most prestigious prize in math) in&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-      "date": "Mon, 30 Nov 2026 18:19:07 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
-    },
-    {
-      "title": "Here’s what you need to know about AI’s potential threat to encryption",
-      "summary": "MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;",
-      "link": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "date": "Mon, 30 Nov 2026 16:40:30 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
     }
   ]
 }
