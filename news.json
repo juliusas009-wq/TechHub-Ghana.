@@ -1,6 +1,46 @@
 {
-  "updated": "2026-12-04T13:59:07.722508+00:00",
+  "updated": "2026-12-04T21:55:29.730733+00:00",
   "articles": [
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "date": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "source": "TechCrunch",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "summary": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+      "date": "Fri, 04 Dec 2026 20:51:06 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "date": "Fri, 04 Dec 2026 18:52:15 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+      "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+      "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+      "date": "Fri, 04 Dec 2026 14:29:53 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Data centers and startups face big changes with new permitting bill",
+      "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+      "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+      "date": "Fri, 04 Dec 2026 14:14:01 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "The biggest obstacle to runaway AI is paying for compute",
       "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
@@ -11,7 +51,7 @@
     },
     {
       "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "summary": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
       "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
       "date": "Fri, 04 Dec 2026 08:50:43 +0000",
       "source": "TechCrunch",
@@ -43,7 +83,7 @@
     },
     {
       "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "summary": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
       "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "date": "Thu, 03 Dec 2026 23:49:46 +0000",
       "source": "TechCrunch",
@@ -118,46 +158,6 @@
       "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
       "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
       "date": "Thu, 03 Dec 2026 19:02:41 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "summary": "Pillowfort will be available to users aged 18 and above at launch.",
-      "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
-      "date": "Thu, 03 Dec 2026 18:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-      "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
-      "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-      "date": "Thu, 03 Dec 2026 17:40:44 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "date": "Thu, 03 Dec 2026 17:36:34 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-      "summary": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-      "link": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-      "date": "Thu, 03 Dec 2026 17:25:40 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "date": "Thu, 03 Dec 2026 16:40:08 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
