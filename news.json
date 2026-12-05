@@ -1,6 +1,38 @@
 {
-  "updated": "2026-12-04T21:55:29.730733+00:00",
+  "updated": "2026-12-05T03:21:29.194388+00:00",
   "articles": [
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "date": "Sat, 05 Dec 2026 01:29:08 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "date": "Sat, 05 Dec 2026 00:14:47 +0000",
+      "source": "TechCrunch",
+      "category": "Artificial Intelligence"
+    },
+    {
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "summary": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "date": "Fri, 04 Dec 2026 22:22:13 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "date": "Fri, 04 Dec 2026 22:07:35 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
       "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
@@ -126,38 +158,6 @@
       "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
       "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
       "date": "Thu, 03 Dec 2026 21:43:28 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "date": "Thu, 03 Dec 2026 19:59:55 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
-      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "date": "Thu, 03 Dec 2026 19:52:11 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "YouTube TV’s base plan price is increasing by $7",
-      "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
-      "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
-      "date": "Thu, 03 Dec 2026 19:10:41 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-      "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "date": "Thu, 03 Dec 2026 19:02:41 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
