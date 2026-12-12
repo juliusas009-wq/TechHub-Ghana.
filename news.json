@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-11T21:13:23.121241+00:00",
+  "updated": "2026-12-12T11:19:46.293458+00:00",
   "articles": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "date": "Sat, 12 Dec 2026 00:11:21 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
@@ -43,7 +51,7 @@
     },
     {
       "title": "Jensen Huang had another bad day in Congress",
-      "summary": "\"I don't know if it's criminal activity or just incredible neglience,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
+      "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
       "link": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
       "date": "Fri, 11 Dec 2026 15:59:27 +0000",
       "source": "TechCrunch",
@@ -152,14 +160,6 @@
       "date": "Thu, 10 Dec 2026 18:49:39 +0000",
       "source": "TechCrunch",
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "Google updates its shopping protocol to let users buy directly from YouTube ads",
-      "summary": "Users will be able to check out from YouTube mobile and TV in the U.S. in a few steps.",
-      "link": "https://techcrunch.com/2026/12/10/google-updates-its-shopping-protocol-to-let-users-buy-directly-from-youtube-ads/",
-      "date": "Thu, 10 Dec 2026 17:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
     },
     {
       "title": "Why dim software factories are the way forward",
