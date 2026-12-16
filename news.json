@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-16T01:28:26.242471+00:00",
+  "updated": "2026-12-16T12:50:15.377509+00:00",
   "articles": [
+    {
+      "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+      "summary": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+      "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+      "date": "Wed, 16 Dec 2026 06:45:18 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "date": "Wed, 16 Dec 2026 03:42:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
       "summary": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
@@ -26,8 +42,8 @@
       "category": "Technology"
     },
     {
-      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
-      "summary": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
       "link": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
       "date": "Tue, 15 Dec 2026 23:35:00 +0000",
       "source": "TechCrunch",
@@ -43,7 +59,7 @@
     },
     {
       "title": "A new kind of cyberattack is targeting coding agents",
-      "summary": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
       "link": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "date": "Tue, 15 Dec 2026 20:49:47 +0000",
       "source": "TechCrunch",
@@ -146,19 +162,11 @@
       "category": "Technology"
     },
     {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "date": "Tue, 15 Dec 2026 12:24:20 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
-      "summary": "Neuralwatt has built software that it says can let today's data centers handle twice as much inference without needing additional power.",
-      "link": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
-      "date": "Tue, 15 Dec 2026 12:00:00 +0000",
-      "source": "TechCrunch",
+      "title": "Introducing AI @ Work",
+      "summary": "For more than 125 years, we’ve been writing about the ways technology is changing the world. In recent years that has meant we have concentrated much of our attention on AI. Our journalism has dug into how the technology is being developed, who is building it, how it works, and what effects it is having&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/",
+      "date": "Wed, 16 Dec 2026 10:00:00 +0000",
+      "source": "MIT Technology Review",
       "category": "Technology"
     },
     {
@@ -232,14 +240,6 @@
       "date": "Fri, 11 Dec 2026 10:00:00 +0000",
       "source": "MIT Technology Review",
       "category": "Artificial Intelligence"
-    },
-    {
-      "title": "The Download: An AI doomsday forecast and the end of gas stations",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s on track In April 2025, the AI Futures Project released “AI 2027,” an influential report that attempted to predict,&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
-      "date": "Thu, 10 Dec 2026 13:10:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
     }
   ]
 }
