@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-17T02:02:43.894521+00:00",
+  "updated": "2026-12-17T08:43:04.405566+00:00",
   "articles": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "date": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
       "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
@@ -26,7 +34,7 @@
       "category": "Artificial Intelligence"
     },
     {
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "summary": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
       "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "date": "Wed, 16 Dec 2026 22:40:04 +0000",
@@ -150,14 +158,6 @@
       "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
       "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
       "date": "Wed, 16 Dec 2026 15:43:42 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "summary": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "link": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
-      "date": "Wed, 16 Dec 2026 15:34:04 +0000",
       "source": "TechCrunch",
       "category": "Technology"
     },
