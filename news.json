@@ -1,6 +1,54 @@
 {
-  "updated": "2026-12-17T08:43:04.405566+00:00",
+  "updated": "2026-12-17T15:37:26.606260+00:00",
   "articles": [
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "date": "Thu, 17 Dec 2026 15:21:16 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
+      "summary": "Regulators are demanding changes to features such as infinite scrolling and autoplay, which lead to \"excessive and compulsive use of its service,\" the commission said in its announcement on Thursday.",
+      "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
+      "date": "Thu, 17 Dec 2026 15:14:50 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million.",
+      "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "date": "Thu, 17 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices.",
+      "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "date": "Thu, 17 Dec 2026 14:39:21 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "date": "Thu, 17 Dec 2026 14:30:22 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+      "date": "Thu, 17 Dec 2026 13:45:00 +0000",
+      "source": "TechCrunch",
+      "category": "Cybersecurity"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
@@ -114,51 +162,27 @@
       "category": "Cybersecurity"
     },
     {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "date": "Wed, 16 Dec 2026 18:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Cybersecurity"
-    },
-    {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "date": "Wed, 16 Dec 2026 17:39:53 +0000",
-      "source": "TechCrunch",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "date": "Thu, 17 Dec 2026 13:10:00 +0000",
+      "source": "MIT Technology Review",
       "category": "Technology"
     },
     {
-      "title": "Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google",
-      "summary": "Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity.",
-      "link": "https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/",
-      "date": "Wed, 16 Dec 2026 17:17:57 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lanthanide metals—did you have that on your 2026 bingo card? (Lanthanides&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "date": "Thu, 17 Dec 2026 11:00:00 +0000",
+      "source": "MIT Technology Review",
+      "category": "Artificial Intelligence"
     },
     {
-      "title": "North Korean hackers stole a record $7.4B in cryptocurrency in 2026",
-      "summary": "That can fund a lot of nuclear weapons.",
-      "link": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "date": "Wed, 16 Dec 2026 16:03:47 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "date": "Wed, 16 Dec 2026 15:54:58 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "link": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "date": "Wed, 16 Dec 2026 15:43:42 +0000",
-      "source": "TechCrunch",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself.&#160; At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to&#8230;",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "date": "Thu, 17 Dec 2026 09:40:09 +0000",
+      "source": "MIT Technology Review",
       "category": "Technology"
     },
     {
@@ -214,30 +238,6 @@
       "summary": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at&#8230;",
       "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "date": "Tue, 15 Dec 2026 08:24:23 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
-    },
-    {
-      "title": "We might be easier to clone than we think",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
-      "date": "Mon, 14 Dec 2026 18:07:49 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
-    },
-    {
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. But a wave of startups is&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "date": "Mon, 14 Dec 2026 13:10:00 +0000",
-      "source": "MIT Technology Review",
-      "category": "Technology"
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The startups interview doctors&#8230;",
-      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "date": "Mon, 14 Dec 2026 10:00:00 +0000",
       "source": "MIT Technology Review",
       "category": "Technology"
     }
