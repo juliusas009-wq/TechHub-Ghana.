@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-19T00:07:59.707557+00:00",
+  "updated": "2026-12-19T05:35:17.255776+00:00",
   "articles": [
+    {
+      "title": "Cybersecurity leaders are not alright",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
+      "link": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+      "date": "Sat, 19 Dec 2026 02:45:00 +0000",
+      "source": "TechCrunch",
+      "category": "Cybersecurity"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "summary": "The dire wolf story is coming apart.",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "date": "Sat, 19 Dec 2026 01:10:18 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
       "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
@@ -144,22 +160,6 @@
       "date": "Thu, 17 Dec 2026 18:29:37 +0000",
       "source": "TechCrunch",
       "category": "Technology"
-    },
-    {
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "date": "Thu, 17 Dec 2026 18:09:35 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "summary": "The same model powering Muse's voice interactions is now available to developers.",
-      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "date": "Thu, 17 Dec 2026 18:00:31 +0000",
-      "source": "TechCrunch",
-      "category": "Programming"
     },
     {
       "title": "The Download: Changing Hollywood’s longevity narrative",
