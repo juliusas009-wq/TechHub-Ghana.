@@ -1,6 +1,14 @@
 {
-  "updated": "2026-12-23T21:04:31.259222+00:00",
+  "updated": "2026-12-24T01:40:26.955196+00:00",
   "articles": [
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "date": "Wed, 23 Dec 2026 22:19:38 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "Tesla delivers its first Cybercab to a private customer",
       "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
@@ -11,7 +19,7 @@
     },
     {
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
       "date": "Wed, 23 Dec 2026 18:51:10 +0000",
       "source": "TechCrunch",
@@ -152,14 +160,6 @@
       "date": "Mon, 21 Dec 2026 21:31:09 +0000",
       "source": "TechCrunch",
       "category": "Technology"
-    },
-    {
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "date": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "source": "TechCrunch",
-      "category": "Cloud Computing"
     },
     {
       "title": "The problem with crop-based jet fuel",
