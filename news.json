@@ -1,6 +1,22 @@
 {
-  "updated": "2026-12-25T21:26:05.091029+00:00",
+  "updated": "2026-12-26T01:29:04.931408+00:00",
   "articles": [
+    {
+      "title": "A look back at the European unicorns of 2026",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "link": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "date": "Fri, 25 Dec 2026 23:45:00 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "date": "Fri, 25 Dec 2026 23:25:29 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
@@ -144,22 +160,6 @@
       "date": "Tue, 22 Dec 2026 16:36:21 +0000",
       "source": "TechCrunch",
       "category": "Cloud Computing"
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "date": "Tue, 22 Dec 2026 15:45:15 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "date": "Tue, 22 Dec 2026 15:00:00 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
