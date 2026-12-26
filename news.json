@@ -1,6 +1,30 @@
 {
-  "updated": "2026-12-26T14:41:07.521641+00:00",
+  "updated": "2026-12-26T19:16:48.985173+00:00",
   "articles": [
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "date": "Sat, 26 Dec 2026 18:25:12 +0000",
+      "source": "TechCrunch",
+      "category": "Technology"
+    },
+    {
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "date": "Sat, 26 Dec 2026 16:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Cloud Computing"
+    },
+    {
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "date": "Sat, 26 Dec 2026 15:00:00 +0000",
+      "source": "TechCrunch",
+      "category": "Cloud Computing"
+    },
     {
       "title": "A look back at the European unicorns of 2026",
       "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
@@ -136,30 +160,6 @@
       "date": "Tue, 22 Dec 2026 20:30:12 +0000",
       "source": "TechCrunch",
       "category": "Technology"
-    },
-    {
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "date": "Tue, 22 Dec 2026 17:21:13 +0000",
-      "source": "TechCrunch",
-      "category": "Technology"
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "date": "Tue, 22 Dec 2026 16:41:50 +0000",
-      "source": "TechCrunch",
-      "category": "Programming"
-    },
-    {
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "link": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "date": "Tue, 22 Dec 2026 16:36:21 +0000",
-      "source": "TechCrunch",
-      "category": "Cloud Computing"
     },
     {
       "title": "Tiny trackers are unlocking the lives of insects",
